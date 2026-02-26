@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ромео и Джульетта | Открытый урок</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🌹</span>
+                <span class="logo-text">Ромео и Джульетта</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active">Главная</a></li>
+                <li><a href="#author" class="nav-link">Автор</a></li>
+                <li><a href="#history" class="nav-link">История</a></li>
+                <li><a href="#plot" class="nav-link">Сюжет</a></li>
+                <li><a href="#characters" class="nav-link">Герои</a></li>
+                <li><a href="#themes" class="nav-link">Темы</a></li>
+                <li><a href="#quotes" class="nav-link">Цитаты</a></li>
+                <li><a href="#legacy" class="nav-link">Наследие</a></li>
+                <li><a href="#activities" class="nav-link">Задания</a></li>
+                <li><a href="#video" class="nav-link">Видео</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero-romeo-juliet.jpg" alt="Ромео и Джульетта">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-subtitle">Вильям Шекспир</div>
+            <h1 class="hero-title">
+                <span class="title-line">Ромео</span>
+                <span class="title-ampersand">&</span>
+                <span class="title-line">Джульетта</span>
+            </h1>
+            <p class="hero-description">Самая знаменитая история любви всех времён</p>
+            <div class="hero-divider">
+                <span class="divider-line"></span>
+                <span class="divider-icon">🌹</span>
+                <span class="divider-line"></span>
+            </div>
+            <p class="hero-tagline">«Вся жизнь — игра, а люди в ней актёры»</p>
+            <a href="#author" class="hero-btn">
+                <span>Начать путешествие</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Прокрутите вниз</p>
+        </div>
+    </section>
+
+    <!-- Автор -->
+    <section id="author" class="author section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Уильям Шекспир</h2>
+                <p class="section-subtitle">Гений английской литературы</p>
+            </div>
+            <div class="author-content">
+                <div class="author-image-wrapper">
+                    <div class="author-image">
+                        <img src="images/shakespeare.jpg" alt="Уильям Шекспир">
+                        <div class="image-frame"></div>
+                    </div>
+                    <div class="author-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">37</span>
+                            <span class="stat-label">пьес</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">154</span>
+                            <span class="stat-label">сонета</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">400+</span>
+                            <span class="stat-label">лет славы</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="author-text">
+                    <div class="text-block">
+                        <h3>Бard of Avon</h3>
+                        <p>Уильям Шекспир (1564–1616) — английский драматург и поэт, один из самых значимых писателей
+                            мировой литературы. Его произведения переведены на все основные языки мира и ставятся чаще,
+                            чем произведения любого другого драматурга.</p>
+                    </div>
+                    <div class="text-block">
+                        <h3>Эпоха Возрождения</h3>
+                        <p>Шекспир творил в эпоху Возрождения — время расцвета искусства, науки и гуманизма. Его пьесы
+                            отражают глубокое понимание человеческой природы, затрагивают вечные темы любви, власти,
+                            предательства и смерти.</p>
+                    </div>
+                    <div class="text-block highlight">
+                        <blockquote>
+                            «Вся жизнь — игра, а люди в ней актёры. У каждого свой выход и уход, и каждый играет
+                            множество ролей»
+                        </blockquote>
+                        <cite>— «Как вам это понравится»</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- История создания -->
+    <section id="history" class="history section dark-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-number">02</span>
+                <h2 class="section-title">История создания</h2>
+                <p class="section-subtitle">От легенды до шедевра</p>
+            </div>
+            <div class="history-timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">1303</span>
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Исторический прототип</h3>
+                        <p>Впервые история о влюблённых из враждующих семейств появилась в Италии. Данте упоминает о
+                            вражде между семьями Монтекки и Капулетти в «Божественной комедии».</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">1562</span>
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>«Трагическая история»</h3>
+                        <p>Артур Брук публикует поэму «Трагическая история Ромео и Джульетты» — основной источник для
+                            Шекспира. Произведение было написано 32 года до шекспировской трагедии.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">1594-1596</span>
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Шекспир создаёт шедевр</h3>
+                        <p>Шекспир пишет трагедию «Ромео и Джульетта», превращая известную историю в глубокое
+                            исследование любви, судьбы и человеческих страстей.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">1597</span>
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Первое издание</h3>
+                        <p>Пьеса была впервые опубликована в Лондоне. С тех пор она не сходит со сцен театров мира и
+                            остаётся одним из самых известных произведений мировой литературы.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="history-image">
+                <img src="images/verona-city.jpg" alt="Верона">
+                <div class="image-caption">Верона — город, где разворачивается действие трагедии</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сюжет -->
+    <section id="plot" class="plot section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Сюжет трагедии</h2>
+                <p class="section-subtitle">Пять актов любви и смерти</p>
+            </div>
+            <div class="plot-acts">
+                <div class="act-card" data-act="1">
+                    <div class="act-number">I</div>
+                    <div class="act-content">
+                        <h3>Знакомство</h3>
+                        <p>В Вероне две знатные семьи — Монтекки и Капулетти — ведут давнюю вражду. Молодой Ромео
+                            Монтекки влюбляется в Джульетту Капулетти на балу у её родителей. Между ними вспыхивает
+                            страстная любовь.</p>
+                        <div class="act-image">
+                            <img src="images/balcony-scene.jpg" alt="Сцена балкона">
+                        </div>
+                    </div>
+                </div>
+                <div class="act-card" data-act="2">
+                    <div class="act-number">II</div>
+                    <div class="act-content">
+                        <h3>Свадьба</h3>
+                        <p>В знаменитой сцене балкона Ромео и Джульетта признаются друг другу в любви. На следующий день
+                            тайно венчаются у монаха Лоренцо, надеясь, что их брак положит конец вражде семейств.</p>
+                    </div>
+                </div>
+                <div class="act-card" data-act="3">
+                    <div class="act-number">III</div>
+                    <div class="act-content">
+                        <h3>Трагедия</h3>
+                        <p>Ромео вступает в поединок с Тибальтом, родственником Джульетты, и убивает его. За это его
+                            изгоняют из Вероны. Джульетта отказывается выходить замуж за Париса, назначенного ей жениха.
+                        </p>
+                        <div class="act-highlight">
+                            <span class="highlight-icon">⚔️</span>
+                            <p>Вражда семейств приводит к первой крови</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="act-card" data-act="4">
+                    <div class="act-number">IV</div>
+                    <div class="act-content">
+                        <h3>Хитрость</h3>
+                        <p>Монах Лоренцо даёт Джульетте зелье, которое погрузит её в смертельно подобный сон на 42 часа.
+                            Родители, считая дочь мёртвой, положат её в семейный склеп. Ромео должен забрать её оттуда.
+                        </p>
+                    </div>
+                </div>
+                <div class="act-card tragic" data-act="5">
+                    <div class="act-number">V</div>
+                    <div class="act-content">
+                        <h3>Смерть</h3>
+                        <p>Ромео не получает письмо с объяснением и, увидев "мёртвую" Джульетту, отравляется.
+                            Проснувшись, Джульетта находит мёртвого возлюбленного и убивает себя его кинжалом. Семьи
+                            примиряются над телами детей.</p>
+                        <div class="act-image">
+                            <img src="images/tragic-ending.jpg" alt="Трагический финал">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Герои -->
+    <section id="characters" class="characters section dark-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Главные герои</h2>
+                <p class="section-subtitle">Судьбы, переплетённые любовью</p>
+            </div>
+            <div class="characters-grid">
+                <div class="character-card main-character">
+                    <div class="character-image">
+                        <div class="character-avatar romeo">R</div>
+                        <div class="character-glow"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Ромео Монтекки</h3>
+                        <span class="character-role">Юноша из знатной семьи</span>
+                        <p>Страстный, импульсивный, романтичный. Сначала влюблён в Розалину, но с первого взгляда теряет
+                            голову от Джульетты. Готов ради любви на всё, даже на смерть.</p>
+                        <div class="character-traits">
+                            <span class="trait">Страстный</span>
+                            <span class="trait">Импульсивный</span>
+                            <span class="trait">Верный</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="character-card main-character">
+                    <div class="character-image">
+                        <div class="character-avatar juliet">J</div>
+                        <div class="character-glow"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Джульетта Капулетти</h3>
+                        <span class="character-role">Юная девушка, 14 лет</span>
+                        <p>Красавица с сильным характером. Несмотря на юный возраст, обладает мудростью и
+                            решительностью. Её любовь к Ромео чиста и самоотверженна.</p>
+                        <div class="character-traits">
+                            <span class="trait">Мудрая</span>
+                            <span class="trait">Смелая</span>
+                            <span class="trait">Преданная</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="character-card secondary">
+                    <div class="character-info">
+                        <h3>Монах Лоренцо</h3>
+                        <span class="character-role">Францисканский монах</span>
+                        <p>Духовник и друг Ромео. Пытается помирить семьи через тайный брак молодых, но его план
+                            tragically fails.</p>
+                    </div>
+                </div>
+                <div class="character-card secondary">
+                    <div class="character-info">
+                        <h3>Меркуцио</h3>
+                        <span class="character-role">Друг Ромео, родственник принца</span>
+                        <p>Остроумный, весёлый, беспечный. Его смерть от руки Тибальта — поворотная точка пьесы, после
+                            которой трагедия становится неизбежной.</p>
+                    </div>
+                </div>
+                <div class="character-card secondary">
+                    <div class="character-info">
+                        <h3>Тибальт</h3>
+                        <span class="character-role">Родственник Капулетти</span>
+                        <p>Вспыльчивый, гордый, ненавидит Монтекки. Его агрессия провоцирует дуэль, в которой погибает
+                            Меркуцио.</p>
+                    </div>
+                </div>
+                <div class="character-card secondary">
+                    <div class="character-info">
+                        <h3>Няня Джульетты</h3>
+                        <span class="character-role">Воспитательница</span>
+                        <p>Заботливая, болтливая, преданная Джульетте. Помогает молодым встречаться, но в решающий
+                            момент не оказывается рядом.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Темы -->
+    <section id="themes" class="themes section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Темы и мотивы</h2>
+                <p class="section-subtitle">Вечные смыслы трагедии</p>
+            </div>
+            <div class="themes-content">
+                <div class="themes-visual">
+                    <img src="images/family-feud.jpg" alt="Вражда семейств">
+                </div>
+                <div class="themes-list">
+                    <div class="theme-item">
+                        <div class="theme-icon">💕</div>
+                        <div class="theme-text">
+                            <h3>Любовь и страсть</h3>
+                            <p>Любовь Ромео и Джульетты — внезапная, всепоглощающая, преодолевающая все преграды. Она
+                                описывается как свет во тьме, как сила, способная изменить мир.</p>
+                        </div>
+                    </div>
+                    <div class="theme-item">
+                        <div class="theme-icon">⚔️</div>
+                        <div class="theme-text">
+                            <h3>Вражда и насилие</h3>
+                            <p>Бессмысленная вражда семейств становится причиной гибели молодых. Трагедия показывает,
+                                как ненависть разрушает самое прекрасное — любовь и жизнь.</p>
+                        </div>
+                    </div>
+                    <div class="theme-item">
+                        <div class="theme-icon">👪</div>
+                        <div class="theme-text">
+                            <h3>Семья и долг</h3>
+                            <p>Герои оказываются между любовью к родным и любовью друг к другу. Их выбор — предать семью
+                                или предать чувства — становится невыносимым.</p>
+                        </div>
+                    </div>
+                    <div class="theme-item">
+                        <div class="theme-icon">✨</div>
+                        <div class="theme-text">
+                            <h3>Судьба и случай</h3>
+                            <p>«Звёздные влюблённые» — так называет их сам Шекспир. Судьба преследует героев: несчастные
+                                случайности, не дошедшие письма, опоздания.</p>
+                        </div>
+                    </div>
+                    <div class="theme-item">
+                        <div class="theme-icon">🌙</div>
+                        <div class="theme-text">
+                            <h3>Свет и тьма</h3>
+                            <p>Джульетта — «солнце», Ромео — её «восток». Образы света и тьмы, дня и ночи пронизывают
+                                всю пьесу, создавая поэтическую атмосферу.</p>
+                        </div>
+                    </div>
+                    <div class="theme-item">
+                        <div class="theme-icon">⏳</div>
+                        <div class="theme-text">
+                            <h3>Время</h3>
+                            <p>Вся трагедия разворачивается всего за пять дней. Стремительность событий подчёркивает
+                                неумолимость судьбы и хрупкость счастья.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цитаты -->
+    <section id="quotes" class="quotes section dark-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Знаменитые цитаты</h2>
+                <p class="section-subtitle">Слова, ставшие легендой</p>
+            </div>
+            <div class="quotes-slider">
+                <div class="quotes-track">
+                    <div class="quote-card active">
+                        <div class="quote-mark">"</div>
+                        <blockquote>
+                            О, Ромео, Ромео! Зачем ты Ромео?<br>
+                            Отречься от отца и от имени своего,<br>
+                            Или, если не хочешь, поклянись любовью мне —<br>
+                            И я не буду более Капулетти.
+                        </blockquote>
+                        <cite>— Джульетта, Акт II, Сцена II</cite>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-mark">"</div>
+                        <blockquote>
+                            Но мягче! Какой свет сквозь окно прорезает?<br>
+                            Это восток, и Джульетта — солнце!<br>
+                            Восходи, прекрасное солнце, и смерти темень прогони,
+                        </blockquote>
+                        <cite>— Ромео, Акт II, Сцена II</cite>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-mark">"</div>
+                        <blockquote>
+                            Прощай, прощай! Поцелуй ещё один —<br>
+                            И я умру, как мученик, без стона.
+                        </blockquote>
+                        <cite>— Ромео, Акт III, Сцена V</cite>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-mark">"</div>
+                        <blockquote>
+                            О проклятье! О злую судьбу мою!<br>
+                            Я — изгнанник, а не убийца!
+                        </blockquote>
+                        <cite>— Ромео, Акт III, Сцена III</cite>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-mark">"</div>
+                        <blockquote>
+                            Ибо никогда не было истории печальнее,<br>
+                            Чем история о Ромео и Джульетте.
+                        </blockquote>
+                        <cite>— Принц Эскал, Акт V, Сцена III</cite>
+                    </div>
+                </div>
+                <div class="quotes-nav">
+                    <button class="quote-btn prev" aria-label="Предыдущая цитата">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="quote-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="quote-btn next" aria-label="Следующая цитата">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Наследие -->
+    <section id="legacy" class="legacy section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2 class="section-title">Культурное наследие</h2>
+                <p class="section-subtitle">Влияние на мировую культуру</p>
+            </div>
+            <div class="legacy-content">
+                <div class="legacy-stats">
+                    <div class="legacy-stat">
+                        <span class="legacy-number">400+</span>
+                        <span class="legacy-label">лет на сцене</span>
+                    </div>
+                    <div class="legacy-stat">
+                        <span class="legacy-number">100+</span>
+                        <span class="legacy-label">экранизаций</span>
+                    </div>
+                    <div class="legacy-stat">
+                        <span class="legacy-number">∞</span>
+                        <span class="legacy-label">вдохновений</span>
+                    </div>
+                </div>
+                <div class="legacy-grid">
+                    <div class="legacy-card">
+                        <div class="legacy-icon">🎭</div>
+                        <h3>Театр</h3>
+                        <p>Пьеса не сходит со сцен театров мира с момента создания. Каждый режиссёр находит в ней новые
+                            смыслы и интерпретации.</p>
+                    </div>
+                    <div class="legacy-card">
+                        <div class="legacy-icon">🎬</div>
+                        <h3>Кино</h3>
+                        <p>От немого кино до голливудских блокбастеров — история Ромео и Джульетты вдохновила сотни
+                            фильмов, включая шедевр База Лурмана 1996 года.</p>
+                    </div>
+                    <div class="legacy-card">
+                        <div class="legacy-icon">🎵</div>
+                        <h3>Музыка</h3>
+                        <p>Опера Беллини, балет Прокофьева, мюзиклы, рок-оперы («Hair», «Jesus Christ Superstar») —
+                            музыка воплощает эту историю вновь и вновь.</p>
+                    </div>
+                    <div class="legacy-card">
+                        <div class="legacy-icon">📚</div>
+                        <h3>Литература</h3>
+                        <p>От «Вестсайдской истории» до современных романов — писатели переосмысливают шекспировский
+                            сюжет в новых контекстах.</p>
+                    </div>
+                    <div class="legacy-card">
+                        <div class="legacy-icon">🎨</div>
+                        <h3>Изобразительное искусство</h3>
+                        <p>Художники от эпохи Возрождения до наших дней создали тысячи полотен, изображающих знаменитые
+                            сцены трагедии.</p>
+                    </div>
+                    <div class="legacy-card">
+                        <div class="legacy-icon">💝</div>
+                        <h3>Символ любви</h3>
+                        <p>Имена Ромео и Джульетта стали нарицательными, символом беззаветной, жертвенной любви,
+                            преодолевающей все преграды.</p>
+                    </div>
+                </div>
+                <div class="legacy-quote">
+                    <blockquote>
+                        «Ромео и Джульетта» — это не просто история любви. Это история о том, как ненависть разрушает
+                        любовь, и как любовь побеждает ненависть — даже ценой жизни.
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивные задания -->
+    <section id="activities" class="activities section dark-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-number">08</span>
+                <h2 class="section-title">Интерактивные задания</h2>
+                <p class="section-subtitle">Погрузимся в мир трагедии вместе</p>
+            </div>
+
+            <div class="activities-grid">
+                <!-- Задание 1: Суд над судьбой -->
+                <div class="activity-card debate-card">
+                    <div class="activity-header">
+                        <span class="activity-number">1</span>
+                        <div class="activity-icon">⚖️</div>
+                        <h3>Суд над судьбой</h3>
+                        <span class="activity-type">Мини-дебаты</span>
+                    </div>
+                    <div class="activity-content">
+                        <p class="activity-description">Разделитесь на 3 группы и приготовьте аргументы за 3–5 минут.
+                            Потом по 1 представителю выступают — ораторская практика!</p>
+
+                        <div class="debate-teams">
+                            <div class="debate-team team-1">
+                                <div class="team-icon">👨‍👩‍👧‍👦</div>
+                                <h4>Группа 1</h4>
+                                <p class="team-position">«Виноваты семьи»</p>
+                                <ul class="team-arguments">
+                                    <li>Вражда Монтекки и Капулетти</li>
+                                    <li>Запрет на любовь</li>
+                                    <li>Давление родителей</li>
+                                </ul>
+                            </div>
+                            <div class="debate-team team-2">
+                                <div class="team-icon">⭐</div>
+                                <h4>Группа 2</h4>
+                                <p class="team-position">«Виновата судьба»</p>
+                                <ul class="team-arguments">
+                                    <li>«Звёздные влюблённые»</li>
+                                    <li>Несчастные случайности</li>
+                                    <li>Не дошедшее письмо</li>
+                                </ul>
+                            </div>
+                            <div class="debate-team team-3">
+                                <div class="team-icon">💔</div>
+                                <h4>Группа 3</h4>
+                                <p class="team-position">«Виноваты сами герои»</p>
+                                <ul class="team-arguments">
+                                    <li>Импульсивность Ромео</li>
+                                    <li>Поспешные решения</li>
+                                    <li>Необдуманные поступки</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="teacher-questions">
+                            <h4>🎤 Вопросы учителя после дебатов:</h4>
+                            <ul>
+                                <li>Актуален ли конфликт поколений сегодня?</li>
+                                <li>Есть ли сегодня «Монтекки и Капулетти»?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Задание 2: Альтернативный финал -->
+                <div class="activity-card">
+                    <div class="activity-header">
+                        <span class="activity-number">2</span>
+                        <div class="activity-icon">✍️</div>
+                        <h3>Если бы финал был другим…</h3>
+                        <span class="activity-type">Творческое задание</span>
+                    </div>
+                    <div class="activity-content">
+                        <p class="activity-description">В парах придумайте альтернативный конец истории. Потом 2–3 пары
+                            озвучат свою версию!</p>
+
+                        <div class="alternative-scenarios">
+                            <div class="scenario-card">
+                                <span class="scenario-icon">💑</span>
+                                <h4>Сценарий А</h4>
+                                <p>Если бы родители поддержали любовь?</p>
+                            </div>
+                            <div class="scenario-card">
+                                <span class="scenario-icon">📨</span>
+                                <h4>Сценарий Б</h4>
+                                <p>Если бы Ромео получил письмо вовремя?</p>
+                            </div>
+                            <div class="scenario-card">
+                                <span class="scenario-icon">📱</span>
+                                <h4>Сценарий В</h4>
+                                <p>Если бы действие происходило в XXI веке?</p>
+                            </div>
+                        </div>
+
+                        <div class="activity-effect">
+                            <strong>Эффект:</strong> развитие креативности + понимание причин трагедии
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Задание 3: Одно слово о любви -->
+                <div class="activity-card">
+                    <div class="activity-header">
+                        <span class="activity-number">3</span>
+                        <div class="activity-icon">☁️</div>
+                        <h3>Одно слово о любви</h3>
+                        <span class="activity-type">Облако смысла</span>
+                    </div>
+                    <div class="activity-content">
+                        <p class="activity-description">Каждый говорит одно слово, которое ассоциируется с
+                            произведением. Слова записываются на доске — получается «облако смысла»!</p>
+
+                        <div class="word-cloud">
+                            <span class="word word-xl">Любовь</span>
+                            <span class="word word-lg">Судьба</span>
+                            <span class="word word-lg">Трагедия</span>
+                            <span class="word word-md">Жертва</span>
+                            <span class="word word-md">Конфликт</span>
+                            <span class="word word-md">Юность</span>
+                            <span class="word word-sm">Страсть</span>
+                            <span class="word word-sm">Вражда</span>
+                            <span class="word word-sm">Надежда</span>
+                            <span class="word word-sm">Смерть</span>
+                            <span class="word word-xs">Романтика</span>
+                            <span class="word word-xs">Семья</span>
+                            <span class="word word-xs">Выбор</span>
+                            <span class="word word-xs">Свет</span>
+                        </div>
+
+                        <p class="word-cloud-hint">💡 Очень красиво смотрится на открытом уроке!</p>
+                    </div>
+                </div>
+
+                <!-- Задание 4: Письмо героям -->
+                <div class="activity-card">
+                    <div class="activity-header">
+                        <span class="activity-number">4</span>
+                        <div class="activity-icon">💌</div>
+                        <h3>Письмо Ромео или Джульетте</h3>
+                        <span class="activity-type">Письменное задание</span>
+                    </div>
+                    <div class="activity-content">
+                        <p class="activity-description">За 2–3 минуты напишите короткое обращение к одному из героев:
+                        </p>
+
+                        <div class="letter-types">
+                            <div class="letter-type">
+                                <span class="letter-icon">💡</span>
+                                <span>Совет</span>
+                            </div>
+                            <div class="letter-type">
+                                <span class="letter-icon">⚠️</span>
+                                <span>Предупреждение</span>
+                            </div>
+                            <div class="letter-type">
+                                <span class="letter-icon">❓</span>
+                                <span>Вопрос</span>
+                            </div>
+                            <div class="letter-type">
+                                <span class="letter-icon">🤗</span>
+                                <span>Поддержка</span>
+                            </div>
+                        </div>
+
+                        <p class="letter-hint">Можно зачитать 2–3 самых интересных письма!</p>
+                    </div>
+                </div>
+
+                <!-- Задание 5: Цитата как итог -->
+                <div class="activity-card quote-activity">
+                    <div class="activity-header">
+                        <span class="activity-number">5</span>
+                        <div class="activity-icon">📜</div>
+                        <h3>Цитата как итог</h3>
+                        <span class="activity-type">Финальная рефлексия</span>
+                    </div>
+                    <div class="activity-content">
+                        <div class="final-quote">
+                            <blockquote>
+                                «Любовь сильнее вражды, но слепые конфликты взрослых разрушают судьбы детей»
+                            </blockquote>
+                        </div>
+
+                        <div class="reflection-question">
+                            <h4>🎤 Вопрос для обсуждения:</h4>
+                            <p class="question-text">«Чему нас учит эта трагедия сегодня?»</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Финальное слово учителя -->
+            <div class="teacher-final-word">
+                <div class="final-word-icon">🌟</div>
+                <h3>Красивое финальное слово учителя</h3>
+                <blockquote>
+                    Трагедия Ромео и Джульетты — это не только история любви.<br>
+                    Это <strong>предупреждение взрослым</strong> и <strong>надежда для молодых</strong>.<br>
+                    Любовь рождается в сердце, но её судьба зависит от общества.
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Видео -->
+    <section id="video" class="video-section section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2 class="section-title">Видеоматериал</h2>
+                <p class="section-subtitle">Погрузимся в атмосферу трагедии</p>
+            </div>
+
+            <div class="video-wrapper">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/6m8lmxJv82U" title="Ромео и Джульетта - видео"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-caption">
+                    <span class="video-icon">🎬</span>
+                    <p>Фрагмент постановки трагедии «Ромео и Джульетта»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Финальное задание -->
+    <section id="final-task" class="final-task section dark-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-number">10</span>
+                <h2 class="section-title">Домашнее задание</h2>
+                <p class="section-subtitle">Задание на размышление</p>
+            </div>
+
+            <div class="final-task-card">
+                <div class="task-header">
+                    <span class="task-number">Задание 2</span>
+                    <h3>Альтернативный финал</h3>
+                </div>
+
+                <div class="task-content">
+                    <div class="task-question">
+                        <span class="question-icon">💭</span>
+                        <p>Представьте, что <strong>письмо дошло вовремя</strong>. Как изменилась бы история?</p>
+                    </div>
+
+                    <div class="task-requirements">
+                        <h4>Требования:</h4>
+                        <ul>
+                            <li>Кратко опишите новый финал</li>
+                            <li>Объём: 4–5 предложений</li>
+                            <li>Подумайте: что бы изменилось в жизни героев?</li>
+                        </ul>
+                    </div>
+
+                    <div class="task-hints">
+                        <h4>💡 Подсказки для размышления:</h4>
+                        <div class="hints-grid">
+                            <div class="hint-item">
+                                <span>🏠</span>
+                                <p>Как бы отреагировали семьи?</p>
+                            </div>
+                            <div class="hint-item">
+                                <span>💍</span>
+                                <p>Смогли бы они быть вместе?</p>
+                            </div>
+                            <div class="hint-item">
+                                <span>⚔️</span>
+                                <p>Закончилась ли бы вражда?</p>
+                            </div>
+                            <div class="hint-item">
+                                <span>🌅</span>
+                                <p>Какой была бы их жизнь?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🌹</span>
+                    <span class="logo-text">Ромео и Джульетта</span>
+                </div>
+                <p class="footer-text">Открытый урок по трагедии Вильяма Шекспира</p>
+                <div class="footer-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-icon">🌹</span>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="footer-quote">«Вся жизнь — игра, а люди в ней актёры»</p>
+                <p class="footer-copyright">© 2026 Открытый урок</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
